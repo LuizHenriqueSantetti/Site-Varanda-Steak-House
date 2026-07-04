@@ -1,0 +1,41 @@
+.gallery-section .gallery-mosaic button {
+  background-position: center;
+  background-size: cover;
+}
+
+.gallery-section .gallery-mosaic button:has(img[src*="prato-varanda.webp"]) {
+  background-image: url('/images/destaques/prato-varanda.webp');
+}
+
+.gallery-section .gallery-mosaic button:has(img[src*="pizza-varanda.webp"]) {
+  background-image: url('/images/galeria/pratos/pizza-varanda.webp');
+}
+
+.gallery-section .gallery-mosaic button:has(img[src*="drink-varanda.webp"]) {
+  background-image: url('/images/galeria/drinks/drink-varanda.webp');
+}
+
+.gallery-section .gallery-mosaic button::before {
+  content: '';
+  position: absolute;
+  inset: -24px;
+  background: inherit;
+  filter: blur(18px);
+  transform: scale(1.08);
+}
+
+.gallery-section .gallery-mosaic img {
+  position: relative;
+  z-index: 1;
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+}
+
+.gallery-section .gallery-mosaic span {
+  z-index: 2;
+}
+
+.gallery-section .gallery-mosaic button:hover img {
+  transform: none;
+}
