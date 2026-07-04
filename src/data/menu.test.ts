@@ -12,5 +12,5 @@ describe('cardápio',()=>{
   it('busca também na descrição',()=>expect(filterMenu(menuItems,'farofa','Todos').length).toBeGreaterThan(0));
   it('tem estado vazio',()=>expect(filterMenu(items,'burger','Todos')).toEqual([]));
   it('mantém todos os ids únicos',()=>expect(new Set(menuItems.map(item=>item.id)).size).toBe(menuItems.length));
-  it('cadastra todos os itens legíveis dos dois cardápios',()=>expect(menuItems).toHaveLength(148));
+  it('cadastra todos os itens legíveis dos dois cardápios, sem duplicados',()=>expect(menuItems).toHaveLength(145));
 });
